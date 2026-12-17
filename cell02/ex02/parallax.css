@@ -1,0 +1,35 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.image {
+    height: 100vh;
+    background-attachment: fixed;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image1 {
+    background-image: url("../../../Downloads/1.jpeg");
+}
+
+.image2 {
+    background-image: url("../../../Downloads/3.jpeg");
+}
+
+.block {
+    height: 60vh;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+p {
+    color: white;
+    font-size: 40px;
+    margin: 0;
+}
