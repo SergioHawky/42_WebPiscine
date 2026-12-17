@@ -6,7 +6,7 @@ function saveCookie() {
     for (var i = 0; i < list.children.length; i++) {
         todos.push(encodeURIComponent(list.children[i].innerText));
     }
-    document.cookie = "todos=" + todos.join("|") + "; max-age=31536000";
+    document.cookie = "todos=" + todos.join("|") + "; max-age=31536000; path=/";
 }
 
 function addTodo(text) {

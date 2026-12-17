@@ -3,7 +3,7 @@ function saveCookie() {
     $("#ft_list").children().each(function () {
         todos.push(encodeURIComponent($(this).text()));
     });
-    document.cookie = "todos=" + todos.join("|") + "; max-age=31536000";
+    document.cookie = "todos=" + todos.join("|") + "; max-age=31536000; path=/";
 }
 
 function addTodo(text) {
